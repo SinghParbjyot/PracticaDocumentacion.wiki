@@ -1,6 +1,6 @@
 # Proyecto PHP: Calculadora Racional
 
-Este módulo consiste en el desarrollo de la clase `CalculadoraRacional.php`. [cite_start]El objetivo es manejar operaciones matemáticas complejas con números fraccionarios, aplicando los estándares de documentación de **PHPDocumentor**[cite: 2, 3].
+Este módulo consiste en el desarrollo de la clase `CalculadoraRacional.php`. El objetivo es manejar operaciones matemáticas complejas con números fraccionarios, aplicando los estándares de documentación de **PHPDocumentor**[cite: 2, 3].
 
 ## Funcionalidades de la Clase
 La clase `Racional` permite realizar las siguientes operaciones aritméticas:
