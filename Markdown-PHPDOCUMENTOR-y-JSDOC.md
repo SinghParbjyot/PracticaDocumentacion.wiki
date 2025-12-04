@@ -1,10 +1,34 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><response-element class="" ng-version="0.0.0-PLACEHOLDER" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><code-block _nghost-ng-c410743378="" class="ng-tns-c410743378-479 ng-star-inserted" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><div _ngcontent-ng-c410743378="" class="code-block ng-tns-c410743378-479 ng-animate-disabled ng-trigger ng-trigger-codeBlockRevealAnimation" jslog="223238;track:impression,attention;BardVeMetadataKey:[[&quot;r_b3aa3aaefaf6b170&quot;,&quot;c_858bad9e12ada352&quot;,null,&quot;rc_6053cc70479216fb&quot;,null,null,&quot;es&quot;,null,1,null,null,1,0]]" data-hveid="0" decode-data-ved="1" data-ved="0CAAQhtANahgKEwiPn5SagqSRAxUAAAAAHQAAAAAQkgQ" style="display: block; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><div _ngcontent-ng-c410743378="" class="formatted-code-block-internal-container ng-tns-c410743378-479" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><div _ngcontent-ng-c410743378="" class="animated-opacity ng-tns-c410743378-479" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><pre _ngcontent-ng-c410743378="" class="ng-tns-c410743378-479" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><code _ngcontent-ng-c410743378="" role="text" data-test-id="code-content" class="code-container formatted ng-tns-c410743378-479" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><span class="hljs-section" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"># 📘 Documentación del Proyecto – PHPDocumentor &amp; JSDoc</span>
+# 📘 Documentación del Proyecto – PHPDocumentor & JSDoc
 
-<span class="hljs-section" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">## 📝 Introducción</span>
+## 📝 Introducción
 
-Este proyecto forma parte de la práctica del módulo <span class="hljs-strong" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">**Despliegue de Aplicaciones Web (DAW)**</span>. [cite<span class="hljs-emphasis" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">_start]Su objetivo principal es la implementación de flujos de documentación profesional automática, garantizando la mantenibilidad y comprensión del código mediante estándares de la industria[cite: 13].
+Este proyecto forma parte de la práctica del módulo **Despliegue de Aplicaciones Web (DAW)**. [cite_start]Su objetivo principal es la implementación de flujos de documentación profesional automática, garantizando la mantenibilidad y comprensión del código mediante estándares de la industria[cite: 13].
+
+El proyecto integra las siguientes tecnologías de documentación:
+
+* [cite_start]**PHPDocumentor:** Para la estandarización de comentarios en el backend (PHP)[cite: 3].
+* [cite_start]**JSDoc:** Para la generación de manuales técnicos en el frontend (JavaScript)[cite: 7].
+* [cite_start]**GitHub Wiki:** Para la presentación centralizada y estructurada del proyecto[cite: 11].
+
+---
+
+## 🧱 Estructura del Repositorio
+
+A continuación se detalla la arquitectura de carpetas del repositorio, dividida por módulos tecnológicos:
+
+```text
+/ (Raíz del Proyecto)
+ │
+ ├── CalculadoraRacional/      → 🐘 Módulo Backend (PHP)
+ │    ├── .phpdoc/             → ⚙️ Caché y configuración interna
+ │    ├── docs/                → 📂 Documentación HTML generada (PHPDocumentor)
+ │    ├── vendor/              → 📦 Dependencias (Composer)
+ │    ├── index.php            → 🚀 Punto de entrada / Script de prueba
+ │    └── Racional.php         → 🧠 Clase Principal (Lógica de Negocio)
+ │
+ └── CalculadoraJS/            → 🟨 Módulo Frontend (JavaScript)
+      ├── docs-js/             → 📂 Documentación HTML generada (JSDoc)
+      └── Calculadora.js       → 🧠 Librería de Funciones Matemáticas
 
 El proyecto integra las siguientes tecnologías de documentación:
 
