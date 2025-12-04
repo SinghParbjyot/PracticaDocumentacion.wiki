@@ -20,11 +20,11 @@ JSDoc | Generador | Creación del manual técnico en /docs-js
 Docker | Infraestructura | Ejecución de herramientas sin instalación local
 Markdown | Formato | Redacción y maquetación de esta Wiki
 
-#🧩 Ejemplos de Código Fuente
-#🐘 1. Backend: PHP con DocBlocks
-#El archivo Racional.php utiliza anotaciones estándar para definir tipos estrictos y retornos de objetos.
+<h2>🧩 Ejemplos de Código Fuente
+🐘 1. Backend: PHP con DocBlocks
+El archivo Racional.php utiliza anotaciones estándar para definir tipos estrictos y retornos de objetos.<h2><br>
 
-#PHP
+PHP
 
 /**
  * Clase que representa un número Racional.
