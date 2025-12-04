@@ -20,7 +20,13 @@ JSDoc | Generador | Creación del manual técnico en /docs-js
 Docker | Infraestructura | Ejecución de herramientas sin instalación local
 Markdown | Formato | Redacción y maquetación de esta Wiki
 
-<hr data-path-to-node="7" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h2 data-path-to-node="8" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">/**
+🧩 Ejemplos de Código Fuente
+🐘 1. Backend: PHP con DocBlocks
+El archivo Racional.php utiliza anotaciones estándar para definir tipos estrictos y retornos de objetos.
+
+PHP
+
+/**
  * Clase que representa un número Racional.
  * Maneja operaciones de fracciones simplificadas automáticamente.
  *
