@@ -36,3 +36,22 @@ Docker | Infraestructura | Ejecución de herramientas sin instalación local
 </body></html><!--EndFragment-->
 </body>
 </html>
+/proyecto
+ ├── CalculadoraRacional.php   → Clase PHP (Modelo de datos)
+ ├── Calculadora.js            → Librería JS (Funciones matemáticas)
+ ├── docs/                     → 📂 HTML generado por PHPDocumentor
+ └── docs-js/                  → 📂 HTML generado por JSDoc
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Herramienta | Tipo | Uso en el Proyecto
+-- | -- | --
+PHP 8 | Lenguaje | Lógica de negocio (Clase Racional)
+PHPDocumentor | Generador | Creación del sitio estático en /docs
+JavaScript ES6 | Lenguaje | Lógica de cliente (Clase Calculadora)
+JSDoc | Generador | Creación del sitio estático en /docs-js
+Docker | Infraestructura | Ejecución de herramientas sin instalación local
+
+</body></html><!--EndFragment-->
+</body>
+</html>
