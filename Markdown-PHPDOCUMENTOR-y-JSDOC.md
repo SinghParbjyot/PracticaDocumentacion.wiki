@@ -1,36 +1,18 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><response-element class="" ng-version="0.0.0-PLACEHOLDER" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><code-block _nghost-ng-c410743378="" class="ng-tns-c410743378-523 ng-star-inserted" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><div _ngcontent-ng-c410743378="" class="code-block ng-tns-c410743378-523 ng-animate-disabled ng-trigger ng-trigger-codeBlockRevealAnimation" jslog="223238;track:impression,attention;BardVeMetadataKey:[[&quot;r_5584999f508990d8&quot;,&quot;c_858bad9e12ada352&quot;,null,&quot;rc_031c8204cbae59b5&quot;,null,null,&quot;es&quot;,null,1,null,null,1,0]]" data-hveid="0" decode-data-ved="1" data-ved="0CAAQhtANahgKEwiPn5SagqSRAxUAAAAAHQAAAAAQ8wQ" style="display: block; font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><div _ngcontent-ng-c410743378="" class="formatted-code-block-internal-container ng-tns-c410743378-523" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><div _ngcontent-ng-c410743378="" class="animated-opacity ng-tns-c410743378-523" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><pre _ngcontent-ng-c410743378="" class="ng-tns-c410743378-523" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><code _ngcontent-ng-c410743378="" role="text" data-test-id="code-content" class="code-container formatted ng-tns-c410743378-523" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><span class="hljs-section" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"># 📘 Documentación del Proyecto – PHPDocumentor &amp; JSDoc</span>
+# 📘 Documentación del Proyecto – PHPDocumentor & JSDoc
 
-<span class="hljs-section" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">## 📝 Introducción</span>
+## 📝 Introducción
 
-Este proyecto forma parte de la práctica del módulo <span class="hljs-strong" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">**Despliegue de Aplicaciones Web (DAW)**</span>. Su objetivo principal es la implementación de flujos de documentación profesional automática, garantizando la mantenibilidad y comprensión del código mediante estándares de la industria.
+Este proyecto forma parte de la práctica del módulo **Despliegue de Aplicaciones Web (DAW)**. Su objetivo principal es la implementación de flujos de documentación profesional automática, garantizando la mantenibilidad y comprensión del código mediante estándares de la industria.
 
 El proyecto integra las siguientes tecnologías de documentación:
 
-<span class="hljs-bullet" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">*</span> <span class="hljs-strong" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">**PHPDocumentor:**</span> Para la estandarización de comentarios en el backend (PHP).
-<span class="hljs-bullet" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">*</span> <span class="hljs-strong" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">**JSDoc:**</span> Para la generación de manuales técnicos en el frontend (JavaScript).
-<span class="hljs-bullet" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">*</span> <span class="hljs-strong" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">**GitHub Wiki:**</span> Para la presentación centralizada y estructurada del proyecto.
+* **PHPDocumentor:** Para la estandarización de comentarios en el backend (PHP).
+* **JSDoc:** Para la generación de manuales técnicos en el frontend (JavaScript).
+* **GitHub Wiki:** Para la presentación centralizada y estructurada del proyecto.
 
 ---
-
-<span class="hljs-section" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">## 🧱 Estructura del Repositorio</span>
-
-A continuación se detalla la arquitectura de carpetas del repositorio, dividida por módulos tecnológicos:
-
-<span class="hljs-code" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">```text
-/ (Raíz del Proyecto)
- │
- ├── CalculadoraRacional/      → 🐘 Módulo Backend (PHP)
- │    ├── .phpdoc/             → ⚙️ Caché y configuración interna
- │    ├── docs/                → 📂 Documentación HTML generada (PHPDocumentor)
- │    ├── vendor/              → 📦 Dependencias (Composer)
- │    ├── index.php            → 🚀 Punto de entrada / Script de prueba
- │    └── Racional.php         → 🧠 Clase Principal (Lógica de Negocio)
- │
- └── CalculadoraJS/            → 🟨 Módulo Frontend (JavaScript)
-      ├── docs-js/             → 📂 Documentación HTML generada (JSDoc)
-      └── Calculadora.js       → 🧠 Librería de Funciones Matemáticas
 </span></code></pre><!----></div></div></div><!----><!----></code-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element><blockquote data-path-to-node="4" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="4,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Nota:</b> Las carpetas <code style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">docs</code> y <code style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">docs-js</code> contienen los sitios web estáticos generados automáticamente, listos para su despliegue o consulta local.</p></blockquote><hr data-path-to-node="5" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h2 data-path-to-node="6" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">📚 Tecnologías Utilizadas</h2>
 Herramienta | Tipo | Uso en el Proyecto
 -- | -- | --
