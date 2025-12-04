@@ -1,35 +1,29 @@
-### PÁGINA 2: Para el proyecto Javascript
+Proyecto JS: Calculadora Estándar
+Este módulo consiste en el desarrollo de la clase Calculadora.js. El objetivo es manejar operaciones matemáticas en el lado del cliente (o servidor con Node.js), aplicando los estándares de documentación de JSDoc.
 
-* **Título de la página:** `Documentacion JS`
-* **Contenido:**
+Funcionalidades de la Clase
+La clase Calculadora permite realizar las siguientes gestiones:
 
-```markdown
-# Proyecto JS: Calculadora Estándar
+Cálculo aritmético básico (suma, resta, multiplicación, división).
 
-Esta sección detalla el desarrollo del script `Calculadora.js`. Se trata de una librería de funciones matemáticas diseñada para ejecutarse en el cliente o servidor, documentada íntegramente con **JSDoc**[cite: 6, 7].
+Gestión de memoria para almacenar el último resultado.
 
-## Descripción del Módulo
-El archivo contiene una clase principal que gestiona:
-1.  Operaciones básicas (suma, resta, multiplicación).
-2.  Gestión de historial de resultados.
-3.  Validación de entradas numéricas.
+Validación de tipos de datos en los parámetros.
 
-## Ejemplo de Sintaxis JSDoc
-Hemos aplicado etiquetas estándar como `@class`, `@constructor` y `@param` para definir la estructura:
+Estructura del Código Documentado
+Para cumplir con los estándares, hemos utilizado bloques de comentarios JSDoc en cada método. A continuación se muestra un ejemplo real del código fuente:
 
-```javascript
+JavaScript
+
 /**
- * Clase que representa una calculadora básica.
- * @class
+ * Realiza la división de dos números.
+ *
+ * @param {number} a - El dividendo.
+ * @param {number} b - El divisor.
+ * @returns {number} El resultado de la división.
+ * @throws {Error} Si el divisor es igual a 0.
  */
-class Calculadora {
-    /**
-     * Multiplica dos valores numéricos.
-     * @param {number} a - El multiplicando.
-     * @param {number} b - El multiplicador.
-     * @returns {number} El producto de la operación.
-     */
-    multiplicar(a, b) {
-        return a * b;
-    }
+dividir(a, b) {
+    if (b === 0) throw new Error("División por cero");
+    return a / b;
 }
