@@ -18,23 +18,7 @@ El proyecto integra las siguientes tecnologías de documentación:
 
 ---
 
-<span class="hljs-section" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">## 🧱 Estructura del Repositorio</span>
 
-A continuación se detalla la arquitectura de carpetas del repositorio, dividida por módulos tecnológicos:
-
-<span class="hljs-code" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">```text
-/ (Raíz del Proyecto)
- │
- ├── CalculadoraRacional/      → 🐘 Módulo Backend (PHP)
- │    ├── .phpdoc/             → ⚙️ Caché y configuración interna
- │    ├── docs/                → 📂 Documentación HTML generada (PHPDocumentor)
- │    ├── vendor/              → 📦 Dependencias (Composer)
- │    ├── index.php            → 🚀 Punto de entrada / Script de prueba
- │    └── Racional.php         → 🧠 Clase Principal (Lógica de Negocio)
- │
- └── CalculadoraJS/            → 🟨 Módulo Frontend (JavaScript)
-      ├── docs-js/             → 📂 Documentación HTML generada (JSDoc)
-      └── Calculadora.js       → 🧠 Librería de Funciones Matemáticas
 </span></code></pre><!----></div></div></div><!----><!----></code-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element><blockquote data-path-to-node="3" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><p data-path-to-node="3,0" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><b style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">Nota:</b> Las carpetas <code style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">docs</code> y <code style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">docs-js</code> contienen los sitios web estáticos generados automáticamente, listos para su despliegue o consulta local.</p></blockquote><hr data-path-to-node="4" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;"><h2 data-path-to-node="5" style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">📚 Tecnologías Utilizadas</h2>
 Herramienta | Tipo | Uso en el Proyecto
 -- | -- | --
