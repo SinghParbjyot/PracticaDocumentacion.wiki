@@ -10,26 +10,6 @@ El proyecto integra las siguientes tecnologías de documentación:
 * [cite_start]**JSDoc:** Para la generación de manuales técnicos en el frontend (JavaScript)[cite: 7].
 * [cite_start]**GitHub Wiki:** Para la presentación centralizada y estructurada del proyecto[cite: 11].
 
----
-
-## 🧱 Estructura del Repositorio
-
-A continuación se detalla la arquitectura de carpetas del repositorio, dividida por módulos tecnológicos:
-
-```text
-/ (Raíz del Proyecto)
- │
- ├── CalculadoraRacional/      → 🐘 Módulo Backend (PHP)
- │    ├── .phpdoc/             → ⚙️ Caché y configuración interna
- │    ├── docs/                → 📂 Documentación HTML generada (PHPDocumentor)
- │    ├── vendor/              → 📦 Dependencias (Composer)
- │    ├── index.php            → 🚀 Punto de entrada / Script de prueba
- │    └── Racional.php         → 🧠 Clase Principal (Lógica de Negocio)
- │
- └── CalculadoraJS/            → 🟨 Módulo Frontend (JavaScript)
-      ├── docs-js/             → 📂 Documentación HTML generada (JSDoc)
-      └── Calculadora.js       → 🧠 Librería de Funciones Matemáticas
-
 El proyecto integra las siguientes tecnologías de documentación:
 
 * [cite_</span>start]<span class="hljs-strong" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important;">**PHPDocumentor:**</span> Para la estandarización de comentarios en el backend (PHP)[cite: 3].
